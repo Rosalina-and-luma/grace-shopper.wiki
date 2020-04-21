@@ -1,4 +1,4 @@
-**# Commit Message Format**
+# **Commit Message Format**
 
 <Action past tense> <elements> <file - relative path>, <extra comments> 
 
